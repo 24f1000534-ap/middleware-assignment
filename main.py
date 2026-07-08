@@ -24,8 +24,8 @@ from starlette.middleware.cors import CORSMiddleware
 MY_EMAIL = "24f1000534@ds.study.iitm.ac.in"  
 
 ALLOWED_ORIGINS = [
-    "https://app-ccqhwq.example.com",   # your assigned CORS origin
-    "https://exam.sanand.workers.dev/tds-2026-05-ga2", 
+    "https://app-ccqhwq.example.com",
+    "https://exam.sanand.workers.dev",
 ]
 
 RATE_LIMIT = 15        # B = 15 requests
